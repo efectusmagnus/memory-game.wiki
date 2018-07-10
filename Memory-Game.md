@@ -2,7 +2,7 @@
 
 The aim of this project was to create a matching game in JavaScript.
 
-![Screenshot 1: How the game looks like.](<a href="https://imgur.com/DQpd4sJ"><img src="https://i.imgur.com/DQpd4sJ.png" title="source: imgur.com" /></a>)
+![Screenshot 1: How the game looks like.](<a href="https://imgur.com/DQpd4sJ"><img src="https://i.imgur.com/DQpd4sJ.png" title="source: imgur.com" /></a>
 
 ## The logic of the game 
 The player must find the similar cards. There are 16 cards. If the player finishes with 10 moves or less, he will receive 3 stars (the whole score). But if the player needs 20 moves, he will receive only two stars. For the other cases, only one star. The time is not a fundamental factor for the whole score, but it is displayed at the end of the game.
